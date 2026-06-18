@@ -1,0 +1,6 @@
+{
+  "name": "Cofre de Vocabulário & Arcade de Idiomas",
+  "description": "Aplicativo para captura ultra-rápida de idiomas (Japonês, Inglês, Francês) e estudo de retenção via repetição espaçada gamificada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
